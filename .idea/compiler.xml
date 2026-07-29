@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="skillforge-assessment" />
+        <module name="skillforge-bootstrap" />
+        <module name="skillforge-social" />
+        <module name="skillforge-auth" />
+        <module name="skillforge-ai" />
+        <module name="skillforge-core" />
+        <module name="skillforge-course" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="skillforge-ai" options="-parameters" />
+      <module name="skillforge-assessment" options="-parameters" />
+      <module name="skillforge-auth" options="-parameters" />
+      <module name="skillforge-bootstrap" options="-parameters" />
+      <module name="skillforge-core" options="-parameters" />
+      <module name="skillforge-course" options="-parameters" />
+      <module name="skillforge-social" options="-parameters" />
+    </option>
+  </component>
+</project>

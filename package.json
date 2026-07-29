@@ -1,0 +1,12 @@
+{
+  "name": "skillforge-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SkillForge Full-Stack Platform",
+  "scripts": {
+    "dev": "npm --prefix skillforge-frontend run dev",
+    "build": "npm --prefix skillforge-frontend run build",
+    "start": "npm --prefix skillforge-frontend run start",
+    "lint": "npm --prefix skillforge-frontend run lint"
+  }
+}

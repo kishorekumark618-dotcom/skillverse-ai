@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.skillforge</groupId>
+        <artifactId>skillforge-backend</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>skillforge-social</artifactId>
+    <name>skillforge-social</name>
+    <description>Social module covering forums, comments, badges, PDF certificates, and in-app/email notifications</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.skillforge</groupId>
+            <artifactId>skillforge-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.skillforge</groupId>
+            <artifactId>skillforge-auth</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.skillforge</groupId>
+            <artifactId>skillforge-course</artifactId>
+        </dependency>
+    </dependencies>
+</project>

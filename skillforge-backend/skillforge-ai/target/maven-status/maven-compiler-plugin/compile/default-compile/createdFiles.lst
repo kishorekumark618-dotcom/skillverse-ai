@@ -1,0 +1,3 @@
+com\skillforge\ai\service\AiService.class
+com\skillforge\ai\controller\AiController.class
+com\skillforge\ai\dto\AiChatRequest.class

@@ -1,0 +1,60 @@
+Frontend
+
+Built using:
+
+React
+TypeScript
+Tailwind CSS
+Redux Toolkit
+React Router
+Axios
+
+The frontend provides a responsive and modern user experience.
+
+Backend
+
+Built using Spring Boot with:
+
+REST APIs
+Spring Security
+JWT authentication
+Hibernate
+Spring Data JPA
+Validation
+Global exception handling
+AI Integration
+
+The platform can integrate an AI model (such as OpenAI or Gemini) to:
+
+Answer learner questions
+Recommend courses
+Generate quizzes
+Review code
+Analyze uploaded resumes
+Suggest personalized learning paths
+Workflow
+Visitor
+   ↓
+Register/Login
+   ↓
+Browse Courses
+   ↓
+Enroll
+   ↓
+Watch Lessons
+   ↓
+Complete Labs
+   ↓
+Take Quiz
+   ↓
+Submit Assignment
+   ↓
+Receive Feedback
+   ↓
+Complete Course
+   ↓
+Generate Certificate
+   ↓
+Earn XP and Badges
+   ↓
+Track Progress

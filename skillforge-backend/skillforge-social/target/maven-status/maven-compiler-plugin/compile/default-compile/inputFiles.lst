@@ -1,0 +1,17 @@
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\controller\CertificateController.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\controller\ForumController.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\dto\CertificateResponse.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\dto\PostRequest.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\dto\PostResponse.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\dto\ThreadRequest.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\dto\ThreadResponse.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\model\Certificate.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\model\ForumCategory.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\model\ForumPost.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\model\ForumThread.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\repository\CertificateRepository.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\repository\ForumCategoryRepository.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\repository\ForumPostRepository.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\repository\ForumThreadRepository.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\service\CertificateService.java
+C:\Users\Noor\Documents\ingage project\skillforge-backend\skillforge-social\src\main\java\com\skillforge\social\service\ForumService.java
