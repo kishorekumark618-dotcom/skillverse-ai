@@ -8,6 +8,9 @@ import DevToolsWidget from "@/components/DevToolsWidget";
 export const metadata: Metadata = {
   title: "SkillVerse – Intelligent Learning, Practice & Certification",
   description: "Learn modern skills with AI tutor assistance, hands-on coding playgrounds, interactive labs, and verified certificates.",
+  icons: {
+    icon: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({
